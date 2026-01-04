@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style1.css"/>
+    <link rel="stylesheet" href="css/style3.css"/>
+    <link rel="stylesheet" href="css/coba.css"/>
+</head>
+    
+    <body>
+<!-- corousail -->
+<div class="container-fluide  carousel-container py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Makanan Populer</h2>
+    <div id="carouselExampleControls" class="carousel slide col-lg-6 offset-lg-3 " data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="gambar makanan/22.jpg" class="d-block w-100 h-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>1</h5>
+            <p><b>GUDEG</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="gambar makanan/3.webp" class="d-block w-100 h-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>2</h5>
+            <p><b>RENDANG</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="gambar makanan/6.jpg" class="d-block w-100 h-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>3</h5>
+            <p><b>DAGING MASAK HITAM</b> </p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- bgloader -->
+        <div class="bg-loader">
+            <div class="loader"></div>
+          </div>
+
+          <!-- navbar -->
+            <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+                <div class="container">
+                  <a class="navbar-brand" href="index.html">Nusantara</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse text-right" id="navbarText">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                      <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link active" href="food.html">Food</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"
+            ></script>
+
+            <!-- Menu Makanan -->
+<div class="container">
+                <div class="floating-box"><center>
+                  <b><img src="gambar makanan/1.jpg">
+                  <a href="#popup" class="button-aktif2 menu">MIE ACEH</a></center></div>
+                <div class="floating-box"><center><img src="gambar makanan/2.jpg">
+                    <a href="#popup1" class="button-aktif2 menu">BIKA AMBON</a></center></div>
+                <div class="floating-box"><center><img src="gambar makanan/3.webp" >
+                    <a href="#popup2" class="button-aktif2 menu">RENDANG</a></center></div>
+                <div class="floating-box"><center><img src="gambar makanan/4.jpg">
+                    <a href="#popup3" class="button-aktif2 menu">GULAI IKAN PATIN</a></center></div>
+                <div class="floating-box"><center><img src="gambar makanan/5.webp">
+                    <a href="#popup4" class="button-aktif2 menu">ASAM PEDAS IKAN BAUNG</a></center></div>
+                <div class="floating-box"><center><img src="gambar makanan/6.jpg">
+                    <a href="#popup5" class="button-aktif2 menu">DAGING MASAK HITAM</a></center></div>
+                <div class="floating-box"><center><img src="gambar makanan/7.webp">
+                    <a href="#popup6" class="button-aktif2 menu">PEMPEK</a></center></div>   
+                  <div class="floating-box"><center>
+                    <img src="gambar makanan/9.jpg">
+                    <a href="#popup7" class="button-aktif2 menu">LAKSO BANGKA</a></center></div>
+                    <div class="floating-box"><center>
+                      <img src="gambar makanan/10.jpg">
+                      <a href="#popup8" class="button-aktif2 menu">LEMPUK DURIAN</a></center></div>
+                  <div class="floating-box"><center>
+                      <img src="gambar makanan/12.jpg">
+                      <a href="#popup9" class="button-aktif2 menu">SERUIT</a></center></div>
+                  <div class="floating-box"><center>
+                      <img src="gambar makanan/13.jpg">
+                      <a href="#popup10" class="button-aktif2 menu">SOTO BETAWI</a></center></div>
+                  <div class="floating-box"><center>
+                      <img src="gambar makanan/11.jpg">
+                      <a href="#popup11" class="button-aktif2 menu">RABEG</a></center></div>
+                  <div class="floating-box"><center>
+                      <img src="gambar makanan/8.jpg">
+                      <a href="#popup12" class="button-aktif2 menu">KAREDOK</a></center></div>
+                  <div class="floating-box"<center>
+                      <img src="gambar makanan/14.jpg"><center>
+                      <a href="#popup13" class="button-aktif2 menu">SOTO KUDUS</a></center></div>
+                      <div class="floating-box"><center><img src="gambar makanan/15.jpg">
+                        <a href="#popup14" class="button-aktif2 menu">SOTO BANJAR</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/16.jpg">
+                        <a href="#popup15" class="button-aktif2 menu">NASI BEKEPOR</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/17.jpg">
+                        <a href="#popup16" class="button-aktif2 menu">SATE IKAN PARI</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/18.jpg">
+                        <a href="#popup17" class="button-aktif2 menu">BUBUR MANADO</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/19.jpg">
+                        <a href="#popup18" class="button-aktif2 menu">BINTE BILUHUTA</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/20.jpg">
+                        <a href="#popup19" class="button-aktif2 menu">UTA KELO</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/21.jpg">
+                        <a href="#popup20" class="button-aktif2 menu">SOKKOL UBI</a></center></div>
+                      <div class="floating-box"><center>
+                        <img src="gambar makanan/22.jpg">
+                        <a href="#popup21" class="button-aktif2 menu"> GUDEG </a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/23.jpg">
+                        <a href="#popup22" class="button-aktif2 menu">RUJAK CINGUR</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/24.jpeg" >
+                        <a href="#popup23" class="button-aktif2 menu">SATE LILIT</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/25.jpg">
+                        <a href="#popup24" class="button-aktif2 menu">KELAQ KELOR</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/26.jpg">
+                        <a href="#popup25" class="button-aktif2 menu">TAPA KOLO</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/27.jpg">
+                        <a href="#popup26" class="button-aktif2 menu">KERUPUK BASAH</a></center></div>
+                    <div class="floating-box"><center><img src="gambar makanan/28.jpg">
+                        <a href="#popup27" class="button-aktif2 menu">KALUMPE</a></center></div>  
+                        <div class="floating-box"><center>
+                          <img src="gambar makanan/29.jpg">
+                          <a href="#popup28" class="button-aktif2 menu">COTO MAKASAR</a></center></div>
+                      <div class="floating-box"><center><img src="gambar makanan/30.jpg">
+                          <a href="#popup29" class="button-aktif2 menu">KASOAMI</a></center></div>
+                      <div class="floating-box"><center><img src="gambar makanan/31.jpg" >
+                          <a href="#popup30" class="button-aktif2 menu">SAMBAL COLO-COLO</a></center></div>
+                      <div class="floating-box"><center><img src="gambar makanan/32.jpg">
+                          <a href="#popup31" class="button-aktif2 menu">MANISAN PALA</a></center></div>
+                      <div class="floating-box"><center><img src="gambar makanan/33.jpg">
+                          <a href="#popup32" class="button-aktif2 menu">IKAN BAKAR MANOKWARI</a></center></div>
+              
+                          </b>
+                 </div>
+
+                 <!-- Popup start -->
+
+                  <div class="popup" id="popup">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/1.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>MIE ACEH</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Mie Aceh merupakan mie pedas yang terbuat dari mi kuning dengan berbagai topping seperti udang, kepiting, daging sapi, atau daging kambing.<br><br>
+                            Asal        : Provinsi Aceh <br><br>
+                            Bahan Dasar : Mie aceh disajikan dengan berbagai macam bumbu rempah yang khas dan dimasak dengan tiga jenis masakan yang berbeda yakni goreng, tumis, dan kuah.<br><br>
+                            Rekomendasi : Apabila anda sedang berada di Aceh dan ingin mencoba makanan tersebut anda bisa mengunjungi Mie Razali di Jl. T. Panglima Polem No.81, Peunayong, Kusalam, Kota Banda Aceh, Aceh 23121. Tempat makan ini sudah ada sejak 1967? </p>
+                        </div>
+                    </div>
+                  </div>
+                  
+                
+                  <div class="popup" id="popup1">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/2.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>BIKA AMBON</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Bika ambon adalah makanan dengan jenis kue basah. Kue ini memiliki ciri berwarna kuning dan memiliki rongga-rongga di bagian dalamnya.<br><br>
+                            Asal        : Provinsi Sumatera Utara<br><br>
+                            Bahan Dasar : tepung tapioka, telur, gula, dan santan.<br><br>
+                            Rekomendasi : Makanan ini mudah dijumpai dimana saja, salah satu merk yang banyak dibeli adalah Bika Ambon Zulaikha. </p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup2">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/3.webp" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>RENDANG</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Rendang memiliki rasa sedikit pedas. Rendang merupakan makanan Indonesia yang mendapatkan penghargaan sebagai makanan lezat pada tahun 2011 dari CNN Go’s 2011.<br><br>
+                            Asal        : Provinsi Sumatera Barat.<br><br>
+                            Bahan Dasar : Rendang adalah masakan daging yang diolah menggunakan rempah-rempah seperti lengkuas, serai, daun jeruk ,kapulaga, santan, dan rempah lainnya.<br><br>
+                            Rekomendasi : Rendang dapat dijumpai di berbagai rumah makan padang salah satunya Rumah Makan Pagi Sore yang memiliki cabang di Bandung dan Jakarta.</p> </p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup3">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/4.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>GULAI IKAN PATIN</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Gulai ikan patin berkuah kental kemerahan dengan potongan daging ikan patin yang cukup besar dengan rasa gurih dan pedas.<br><br>
+                            Asal        : Provinsi Riau<br><br>
+                            Bahan Dasar : Bahan yang pasti ada pada masakan ini adalah bawang merah, bawang putih, serai, kunyit, kemiri dan daun salam yang akan membuat kuah menjadi kental. <br><br>
+                            Rekomendasi : Anda dapat menjumpai restoran Garuda yang memiliki cabang di Medan, Jakarta, Lampung, dan Pekabaru. </p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup4">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/5.webp" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>ASAM PEDAS IKAN BAUNG</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Ikan baung merupakan ikan air tawar memiliki tekstur berdaging tebal dan rasa khas. Asam pedas ikan baung memiliki rasa yang pedas dan rasa asam menyegarkan.<br><br>
+                            Asal        : Provinsi Kepulauan Riau <br><br>
+                            Bahan Dasar : Daun salam, cabai merah, bawang merah dan putih, kunyit, tomat, daun jeruk, jahe, lengkuas, dan bumbu rempah lainnya.<br><br>
+                            Rekomendasi : Anda dapat mencoba makanan tersebut di salah satu restoran yang ada di Pekanbaru yaitu Rumah Makan Pondok Asam Pedas Baung di Jalan Jenderal Sudirman, Pekanbaru.</p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup5">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/6.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>DAGING MASAK HITAM</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Daging Masak Hitam memiliki khas kuahnya hitam pekat dan manis gurih. Dagingnya yang lembut dengan bumbu yang meresap sempurna. Merupakan salah satu hidangan yang populer bagi masyarakat Jambi yang umumnya tersaji dalam berbagai acara atau perayaan besar kedaerahan sebagai makanan khas Provinsi Jambi.<br><br>
+                            Asal        : Provinsi Jambi<br><br>
+                            Bahan Dasar : daging sapi, kecap, kelapa yang disangrai, kayu manis, ketumbar, santan, jahe dan lainnya.<br><br>
+                            Rekomendasi : Untuk daging masak hitam sendiri banyak dijumpai di rumah makan yang berada di Jambi.</p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup6">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/7.webp" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>PEMPEK</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Pempek merupakan makanan yang terbuat dari ikan tenggiri yang digiling dan dicampur dengan tepung kaji atau tepung sagi dan disajikan dengan kuah atau disebut cuko pempek yang terasa manis dan asam.<br><br>
+                            Asal        : Provinsi Sumatera Selatan<br><br>
+                            Bahan Dasar : Pempek berbahan dasar ikan tenggiri, tepung kanji atau tepung sagu, garam dan penyedap rasa. Cuko berbahan dasaar gula merah, cuka, asam jawa dan bumbu penyedap.<br><br>
+                            Rekomendasi : Anda dapat membeli pempek melalui situs belanja online merek yang disarankan adalah Pempek Candy dan untuk makan langsung ke tempat maka anda dapat berkunjung ke Pempek Sari Sanjaya yang sudah berdiri sejak tahun 1997 dan memiliki cabang di Jakarta dan Banten.</p>
+                        </div>
+                    </div>
+                  </div>
+                
+                
+                
+
+                  <div class="popup" id="popup7">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/9.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>LAKSO BANGKA</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          
+                          <p align="justify">LAKSO (LAKSA) Bangka adalah makanan KHAS Bangka Belitung. LAKSO adalah adaptasi mie ke dalam masyarakat Bangka Belitung. Layaknya Spaghetti yang merupakan adaptasi mie ke dalam masyarakat Italia. LAKSO atau LAKSA kini tidak hanya terdapat di Bangka Belitung, tetapi juga tersebar di daerah-daerah lain di Pulau Sumatera, seperti di Lampung, Palembang, Jambi, Medan bahkan hingga ke negeri-negeri jiran seperti Malaysia dan Singapura.<br><br>
+                          Asal : Provinsi Kepulauan Bangka Belitung.<br><br>
+                          Bahan Dasar : Lakso Bangka adalah beras, tepung sagu tani, air, garam, gula, daging ikan kukus, santan kental, bawang merah, bawang putih, kunyit, lengkuas dan serai.<br><br>
+                          Rekomendasi : Lakso dapat dijumpai di berbagai warung khas Bangka yang menyediakan lempah kuning.</p>
+                        </div>
+                    </div>
+                  </div>
+
+
+                  <div class="popup" id="popup8">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/10.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center> <h2>LEMPUK DURIAN</h2></center>
+                        </div>
+                        <div class="popup__text">
+                              <p align="justify"> Lempuk Durian merupakan salah satu makanan khas Bengkulu. Makanan ini berupa dodol dari daging buah durian dan karena terbuat dari daging buah durian tersebut maka wangi durian pun akan semakin terasa.br><br>
+                              Asal : Provinsi Bengkulu.<br><br>
+                              Bahan Dasar : Lempuk Durian adalah daging durian, gula pasir, gula aren dan garam. <br><br>
+                              Rekomendasi : Lempuk Durian dapat dijumpai di pusat souvenir di Kota Bengkulu.</p>   </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup9">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/12.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>Seruit</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Seruit merupakan salah satu makanan khas Lampung. Seruit adalah sajian ikan goreng dengan sambal spesial mangga dan tempoyak yang pastinya menggugah selera.<br><br>
+                            Asal : Provinsi Lampung.<br><br>
+                            Bahan Dasar : Seruit adalah daging ikan patin, jeruk nipis, kunyit, bawang putih, bawang merah, garam, mangga muda, tempoyak, cabai keriting, cabai rawit, tomat dan terasi.<br><br>
+                            Rekomendasi : Seruit hanya dapat ditemukan di rumahan. Tidak banyak pedagang kaki lima atau restoran yang memilih seruit sebagai menu makanannya.</p>    
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup10">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/13.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>SOTO BETAWI</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Soto Betawi merupakan salah satu jenis soto khas Nusantara yang paling digemari. Berkuah putih dan cukup kental, soto Betawi ada yang terbuat dari santan kelapa atau susu. Tak ayal, menu ini identik dengan rasa gurih.<br><br>
+                            Asal : Provinsi DKI Jakarta.<br><br>
+                            Bahan Dasar : Soto Betawi adalah daging sapi bagian sandung lumur, babat sapi, paru sapi, kecap manis, pala bubuk, cengkih, serai, daun jeruk, lengkuas, garam, daun salam, gula, merica bubuk, santan, minyak, air, bawang merah, bawang putih, kemiri, jahe dan ketumbar bubuk.<br><br>
+                            Rekomendasi : Soto Betawi dapat ditemukan di Jakarta sebagai menu makanan tradisional khas Suku Betawi.</p>
+                       </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup11">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/11.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>RABEG</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Rabeg merupakan salah satu jenis soto khas Nusantara yang paling digemari. Berkuah putih dan cukup kental, soto Betawi ada yang terbuat dari santan kelapa atau susu. Tak ayal, menu ini identik dengan rasa gurih.<br><br>
+                            Asal : Provinsi DKI Jakarta.<br><br>
+                            Bahan Dasar : Rabeg adalah daging kambing, usus kambing, hati kambing, jahe, serai, daun jeruk, air, bawang merah, jahe, tomat merah, garam, merica bubuk, cengkih, kayu manis, pala, kecap manis, daun bawang, cuka dan minyak.<br><br>
+                            Rekomendasi : Rabeg dapat ditemukan di warung tenda Kota Cilegon dan Serang.</p>
+                    </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup12">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/8.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>KAREDOK</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Karedok adalah salah satu makanan Khas Sunda, dibuat dengan bahan-bahan sayuran mentah antara lain; mentimun, tauge, kembang kol, kacang panjang, daun kemangi dan terong. Lezat untuk penggemar makanan sehat.<br><br>
+                            Asal : Provinsi Jawa Barat.<br><br>
+                            Bahan Dasar : Karedok adalah tauge, kacang panjang, sayur kol, daun kemangi, terong bulat hijau, ketimun, kacang tanah, gula merah, bawang putih, cabe rawit merah, kencur, terasi, air asam jawa, garam dan air.<br><br>
+                            Rekomendasi : Karedok dapat dijumpai di dalam maupun diluar wilayah Sunda, seperti Jakarta, Semarang dan Yogyakarta. </p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup13">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/14.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>SOTO KUDUS</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Soto Kudus adalah salah satu makanan khas Jawa Tengah. Berkuah bening, soro khas Kudus nikman dimakan saat hangat. Bumbunya gurih dengan isian suwiran ayam kampung. Cocok jadi penghangat badan saat hujan.<br><br>
+                            Asal : Provinsi Jawa Tengah.<br><br>
+                            Bahan Dasar : Soto Kudus adalah daging sapi, serai, jahe, lengkuas, daun salam, daun jeruk, garam, gula pasir, minyak, air, bawang putih, bawang merah, kemiri, kunyit, merica, ketumbar dan jinten.<br><br>
+                            Rekomendasi : Soto Kudus dapat dijumpai di Kudus dan berbagai kota di Indonesia, seperti Jakarta.</p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup14">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/15.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>SOTO BANJAR</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Seperti halnya soto ayam, bumbu soto Banjar berupa bawang merah, bawang putih dan merica, tetapi tidak memakai kunyit. Bumbu ditumis lebih dulu dengan sedikit minyak goreng atau minyak 
+                            samin hingga harum sebelum dimasukkan ke dalam kuah rebusan ayam. Soto Banjar ini biasanya <br><br>
+                            Asal : Provinsi Kalimantan Selatan <br><br>
+                            Bahan Dasar : Soto banjar terbuat dari bahan utama ayam, serta memiliki aroma rempah-rempah seperti kayu manis, biji pala, dan cengkih. <br><br>
+                            Rekomendasi : Soto Banjar Ading adalah sebuah restoran yang menyajikan cita rasa khas Banjarmasin. yang berada di Jalan Waas No 5C, Bandung.</p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup15">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/16.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>NASI BEKEPOR</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Nasi Bekepor khas Kutai Kartanegara merupakan nasi yang dicampur dengan ikan asin, rempah-rempah, dan minyak sayur. Nasi Bekepor biasanya disajikan 
+                             bersama dengan sayur gangan asam kukar yang merupakan sejenis sayur asem yang diolah bersama dengan kepala ikan dan ubi manis<br><br>
+                            Asal : Provinsi Kalimantan Timur<br><br>
+                            Bahan Dasar : seperti daun kemangi, cabai, ikan goreng kering yang sudah dihancurkan dan sedikit perasan jeruk nipis dimasukkan ke dalam kenceng, kendil atau panci.<br><br>
+                            Rekomendasi : Nasi bekepor ini dapat dengan mudah ditemui di beberapa warung makan sekitar Kutai Kartanegara. Salah satunya di D'Lotus Restoran Hotel Mercure yang berada di Banjarmasin.</p>
+                        </div>
+                    </div>
+                  </div>
+                   
+                  <div class="popup" id="popup16">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/17.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>SATE IKAN PARI</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Sate ikan pari khas Tana Tidung dibuat dari bahan utama ikan pari yang diambil dari Sungai Sesayap, 
+                            Tana Tidung, Kalimantan Utara. Ikan pari diolah dengan terlebih dahulu dicuci bersih kemudian dipotong 
+                            dan direndam dalam air jeruk nipis.<br><br>
+                            Asal : Provinsi Kalimantan Utara<br><br>
+                            Bahan Dasar : hidangan sate ini berbahan dasar ikan pari yang dipotong kecil - kecil dan direndam air jeruk.
+                            Dibumbui dengan bumbu - bumbu rempah - rempah khas kalimantan utara.<br><br>
+                            Rekomendasi: Sate Ikan pari ini banyak di temukan di sungai Sesayap yang ada di Kalimantan Utara.</p>
+                        </div>
+                    </div>
+                  </div>
+                  
+                  <div class="popup" id="popup17">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/18.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>BUBUR MANADO</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Bubur Manado merupakan campuran berbagai macam sayuran, tidak mengandung daging.Biasanya dapat disajikan dengan ikan asin dan tahu goreng serta berbagai 
+                            macam pelengkap hidangan lainnya.<br><br>
+                            Asal : Provinsi Sulawesi Utara<br><br>
+                            Bahan Dasar : Bubur Manado merupakan campuran berbagai macam sayuran yaitu labu kuning yang juga disebut 
+                            sambiki, beras, singkong, bayam, kangkung, daun gedi, jagung, dan kemangi.<br><br>
+                            Rekomendasi : Di Bandung ada beberapa rumah makan yang menyajikan aneka makanan khas Manado yaitu, 
+                            Manadong, Rica Rica Resto, Rumah Makan Legoh, Warong Sombar.</p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup18">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/19.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>BINTE BILUHUTA</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Binte Biluhuta memiliki tiga rasa yang khas yakni manis, asin dan pedas. Dalam Bahasa Indonesia Binte yang artinya jagung dan orang 
+                            Gorontalo sering menyebutnya Milu sedangkan Biluhuta artinya disiram jadi kalau diartikan namanya menjadi jagung yang disiram.<br><br>
+                            Asal : Provinsi Gorontalo<br><br>
+                            Bahan Dasar : Binte Biluhuta merupakan sup yang terdiri dari jagung, ikan atau udang.<br><br>
+                            Rekomendasi : Di Gorontalo, binte biluhuta dapat ditemukan di mana-mana salah satunya dirumah makan Bulotada'a.</p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup19">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/20.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>UTA KELO</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Rasa khas Uta Kelo terletak pada kombinasi rasa gurih yang dihasilkan oleh santan serta rasa pedas yang 
+                            dihasilkan oleh cabai rawit yang menjadi salah satu bumbu utama dalam makanan satu ini.<br><br>
+                            Asal : Provinsi Sulawesi Tengah<br><br>
+                            Bahan Dasar : Uta Kelo terbuat dari campuran daun kelor yang dimasak bersama santan. Dapat juga dengan menambahkan bahan pendamping seperti pisang kapok, udang, ataupun terong.<br><br>
+                            Rekomendasi :  Uta Kelo dapat kita temukan mulai dari penjual makanan kaki lima hingga restoran. Salah satunya
+                            Rumah Makan Darisa yang berada di Kota Palu. </p>
+                        </div>
+                    </div>
+                  </div>
+                
+                  <div class="popup" id="popup20">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/21.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>SOKKOL UBI</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Salah satu kuliner tradisional yang terkenal sebagai makanan khas Mandar, Sulawesi Barat (Sulbar) adalah Sokkol Ubi. 
+                            Menu ini menyajikan singkong kemudian dicampur dengan kacang hijau, serta kelapa parut segar kemudian dibungkus daun 
+                            pisang muda. Tampilannya yang putih cerah begitu menggugah selera.<br><br>
+                            Asal : Provinsi Sulawesi Barat <br><br>
+                            Bahan Dasar : Bahan dasar sokkol ubi yakni singkong, kacang hijau, kelapa parut, serta daun pisang muda untuk bungkusan.<br><br>SS 
+                            Rekomendasi : kita bisa menikmati Sokkol Ubi ini dibeberapa tempat penjualan makanan khas Mandar. Tempatnya di jalan Martadinata tidak jauh dari kantor Gubernur Sulbar</p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup21">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/22.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>GUDEG</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Gudeg adalah hidangan khas Provinsi Daerah Istimewa Yogyakarta yang terbuat dari nangka muda yang dimasak dengan santan. Perlu waktu berjam-jam untuk membuat hidangan ini. Warna coklat biasanya dihasilkan oleh daun jati yang dimasak bersamaan. Gudeg biasanya dimakan dengan nasi dan disajikan dengan kuah santan kental (areh), ayam kampung, telur, tempe, tahu dan sambal goreng krecek.<br><br>
+                            Asal        : DI Yogyakarta <br><br>
+                            Bahan Dasar : gula aren, butir telur (rebus matang lalu kupas), daun salam, lengkuas, santan kelapa ,nangka muda<br>bawang merah, bawang putih, kemiri, ketumbar, makan garam, merica bubuk<br><br>
+                            Rekomendasi : Apabila anda sedang berada di Yogyakarta dan ingin mencoba makanan tersebut anda bisa datang ke Gudeg Yu Djum yang Melegenda di Jogja, Gudeg Permata Bu Pujo dan masih banyak lagi </p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup22">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/23.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>RUJAK CINGUR</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Rujak cingur adalah salah satu makanan tradisional yang mudah ditemukan di daerah Jawa Timur, terutama di daerah asalnya Surabaya. Dalam bahasa Jawa kata cingur berarti "mulut", hal ini merujuk pada bahan irisan mulut atau moncong sapi yang direbus dan dicampurkan ke dalam hidangan. <br><br>
+                            Asal        : Jawa Timur <br><br>
+                            Bahan Dasar : Rujak cingur disajikan dengan berbagai macam bahan yaitu Cingur, Tauge, Kangkung, Mentimun, Bengkuang, Tempe, Tahu, Cabai rawit, Kacang tanah goreng, Petis udang, Bawang putih goreng, Air asam jawa, Gula merah, Garam, Pisang klutuk, air matang.   <br><br>
+                            Rekomendasi : Apabila anda sedang berada di Jawa Timur dan ingin mencoba makanan tersebut anda bisa Rujak Cingur Delta di Kota Surabaya </p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup23">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/24.jpeg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>SATE LILIT</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Bali, pulau dewata punya sate yang unik dan enak. Sate lilit biasa dibuat dari daging ikan dengan bumbu genep yang komplet. Dililitkan pada sebatang serai sehingga saat dibakar di atas api arang aromanya makin seda.p <br><br>
+                            Asal        : Bali <br><br>
+                            Bahan Dasar : Daging Ayam/Ikan, serai berfungsi sebagai tusuknya, dan berbagai rempah untuk membuat cita rasanya semakin enak.<br><br>
+                            Rekomendasi : Apabila anda sedang berada di Bali dan ingin mencoba makanan tersebut anda bisa mengunjungi Sate Lilit Bapak Monoh, Warung Muslim Sate Lilit Pekambingan di daerah Denpasar. </p>
+                          </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup24">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/25.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>KELAQ KELOR</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Kelaq kelor adalah masakan yang menggunakan daun kelor sebagai bahan utama dalam masakan sayur bening di beberapa desa di Lombok. Tidak banyak yang mengetahui bahwa kelor dapat dijadikan sebagai sayur bening yang segar dan sangat enak bagi warga di luar Lombok.<br><br>
+                            Asal        : Nusa Tenggara Barat <br><br>
+                            Bahan Dasar : Kelaq Kelor disajikan dengan berbagai macam bumbu yang khas.<br><br>
+                            Rekomendasi : Apabila anda sedang berada di Nusa Tenggara Barat dan ingin mencoba makanan tersebut anda bisa datang ke daerah Lombok atau membuatnya sendiri.</p>
+                           </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup25">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/26.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>TAPA KOLO</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Di Nusa Tenggara Timur terdapat nasi yang dibuat dengan cara lain. Nasi tersebut bernama kolo. Nasi kolo atau nasi bakar atau nasi bambu biasa dihidangkan untuk acara adat seperti penti atau syukuran sehabis panen. Jadi, penti adalah ritual ungkapan rasa syukur karena diberi panen, rasa syukur atas kehidupan di satu tahun terakhir dan untuk memohon perlindungan serta keharmonisan di masa depan. Sajian resep kolo khas NTT juga menjadi hidangan utama di acara pergantian tahun.<br><br>
+                            Asal        : Nusa Tenggara Timur <br><br>
+                            Bahan Dasar : Beras, bumbu penyedap dan daun daun pisang sebagas pembungkus.<br><br>
+                            Rekomendasi : Apabila anda sedang berada di Nusa Tenggara Timur dan ingin mencoba makanan tersebut anda bisa datang ke daerah Manggarai Timur atau membuatnya sendiri
+                    </div>
+                  </div>
+                </div>
+
+            <div class="popup" id="popup26">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/27.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>KERUPUK BASAH</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">kerupuk basah atau dalam bahasa setempat disebut 'temet' ini dibentuk lonjong memanjang dengan panjang berkisar 15 hingga 25 sentimeter dengan diameter sekitar 2-3 sentimeter. Ada dua varian rasa unggulan dari kerupuk basah ini, yaitu ikan toman dan ikan belida.<br><br>
+                            Asal        : Kalimantan Barat <br><br>
+                            Bahan Dasar : kerupuk Basah terbuat dengan daging ikan dan berbagai macam bumbu rempah yang khas, makana ini juga disajikan dengan sambal kacang.<br><br>
+                            Rekomendasi : Apabila kalian ingin merasakan kerupuk basah ini, kaian bisa datang langsung ke Kalimantan Barat atau membuatnya sendiri. </p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup27">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/28.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>KALUMPE</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Kalumpe atau Karuang adalah jenis masakan khas Dayak yang berbahan dasar daun singkong. Namun daun singkong dalam masakan ini bukan yang utuh, melainkan yang telah ditumbuk halus menggunakan lesung/lisung.<br><br>
+                            Asal        : Kalimantan Tengah <br><br>
+                            Bahan Dasar : Kalumpe terbuat dari Daun singkong yang sudah ditumbuk halus, Terong kecil, air,Santan secukupnya, Bawang merah, Bawang putih, Lengkuas, Cabai, Garam, Merica .<br><br>
+                            Rekomendasi : Apabila kalian ingin merasakan Kalumpe, kalian bisa datang langsung datang ke Kalimantan atau membuatnya sendiri  </p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup28">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/29.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>COTO MAKASAR</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Coto Makassar atau yang kadang disebut dengan nama Coto Mangkasara merupakan kuliner khas kebanggaan masyarakat Makassar, Kuliner khas Makassar ini mudah ditemui, khususnya di kota Makassar dan sekitarnya.
+                            Kuahnya dibuat dari rebusan jeroan bercampur daging sapi yang diiris-iris kecil-kecil. Biasanya coto ini dinikmati bersama ketupat atau burasa khas Makassar.<br><br>
+                            Asal        :  Sulawesi Selatan<br><br>
+                            Bahan Dasar : Coto Makasar dibuat dengan berbagai macam bumbu rempah yang khas dan berbeda dengan soto dari daerah lain<br><br>
+                            Rekomendasi : Apabila kalian sedang berada di Sulawesi Selatan dan ingin mencoba makanan tersebut anda bisa mengunjungi temapt makan coto makassar </p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup29">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/30.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>KASOAMI</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Kasoami memiliki arti makanan dari ubi kayu yang diolah dengan uap panas (soa). Salah satu makanan khas Suku Buton ini dibuat dari tepung ubi kayu dan diolah menjadi gaplek dan difermentasi.<br><br>
+                            Asal        : Sulawesi Tenggara <br><br>
+                            Bahan Dasar : Bahan dasar kasoami adalah ubi kayu.<br><br>
+                            Rekomendasi : kita dapat bisa menemukan makanan Kasoami ini hampir di setiap rumah makan di Kendari. </p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup30">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/31.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>SAMBAL COLO-COLO</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Sambal colo-colo adalah sambal yang populer di Sulawesi dan Maluku. Sambal colo-colo memiliki perpaduan rasa segar, pedas, dan manis. Di Maluku, ada dua versi sambal colo-colo yaitu pakai kecap dan tidak pakai kecap. Penambahan kecap dalam sambal colo-colo dipengaruhi oleh perantau Jawa yang datang ke Maluku. Sambal colo-colo yang pakai kecap ini mirip dengan sambal kecap. Bedanya, sambal colo-colo ditambahkan air jeruk nipis untuk citarasa segar<br><br>
+                            Asal        : Maluku <br><br>
+                            Bahan Dasar :cabai, kecap, dan air jeruk nipis.<br><br>
+                            Rekomendasi : Untuk menikmati sambal ini anda dapat membuatnya sendiri karena bahannya yang mudah atau bisa membelinya di e-commerce. </p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup31">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/32.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                          <center><h2>MANISAN PALA</h2></center>
+                        </div>
+                        <div class="popup__text">
+                          <p align="justify">Manisan pala punya rasa manis dan asam yang segar, cocok dinikmati setelah makan makanan bersantan.
+
+                            Asal        : Maluku Utara  <br><br>
+                            Bahan Dasar : Pala, Garam, Gula <br><br>
+                            Rekomendasi : Dapat dicari di e-commerce dengan berbagai merk salah satunya adalah merk Manisan Pala Banda Khas Maluku.</p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="popup" id="popup32">
+                    <div class="popup__content">
+                      <div class="popup__img">
+                        <center><img src="gambar makanan/33.jpg" alt="10"></center>
+                        <a href="#container" class="popup__close">&times;</a>
+                      </div>
+                      <div class="popup__header">
+                        <center><h2>IKAN BAKAR MANOKWARI</h2></center>
+                      </div>
+                      <div class="popup__text">
+                        <p align="justify">Ikan Bakar dari Manokwari ini mempunyai cita rasa bumbu yang berbeda karena menggunakan sambal khas yang hanya bisa ditemui di Papua. bumbu yang disiram pada ikan bakar tersebut yaitu berupa sambal yang digiling kasar disajikan mentah (tidak turut dibakar) yang terkenal dengan rasa pedasnya yang unik. 
+
+                          Asal        : Papua Barat <br><br>
+                          Bahan Dasar : Ikan tongkol, bawang merah, bawang putih, Jahe, Asam Jawa, Jeruk Nipis, dan Bumbu Penyedap.<br><br>
+                          Rekomendasi : Rumah Makan Ikan Bakar Kebun Sirih di Jl. Yos Sudarso (lanal) Manokwari. </p>
+                    </div>
+                  </div> 
+                </div>
+
+                   <!-- popup end -->
+
+              <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <!-- Script Loader -->
+            <script type="text/javascript"> 
+              $(document).ready(function(){
+                $(".bg-loader").hide();
+              })
+            </script>
+          </body>
+</html>

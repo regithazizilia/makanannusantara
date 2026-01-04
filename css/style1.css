@@ -1,0 +1,106 @@
+.navbar{
+    border-radius: 10px;
+    background-color: #5fd069df;
+    font-family: "monaco";
+}
+body{
+    background-color: #F5DF99;
+}
+.floating-box {
+    display: inline-block;
+    width: 300px;
+    margin: 10px 15px;
+    margin-left: 5px;
+    padding: 25px 50px;
+    background-color: #ffffffb1;
+    border-radius: 50px;
+    box-shadow: 5px 10px #5555557d;
+}
+      .carousel-container{
+          background-color: rgba(255, 255, 255, 0.796);
+          height: auto;
+          margin: 60px 15px;
+          margin-left: 100px;
+          margin-right: 100px;
+          color: rgb(0, 0, 0);
+          border-radius: 20px;
+          font-family: "monaco";
+        
+}
+
+.floating-box ul li a:hover {
+    background-color: yellowgreen;
+    color: #73AD21;
+}
+
+.after-box {
+    border: 3px solid red; 
+}
+
+img {
+    width: 200px;
+    height: 145px;
+    border-radius: 20px;
+}
+
+.button-aktif2 {
+    padding: 5px 20px;
+    width: 200px;
+    margin-top: 10px;
+    float: left;
+    border-radius: 60px;
+    background-color:#64b56a;
+    font-size: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: "monaco";
+}
+
+.button-aktif3 {
+    padding: 5px 20px;
+    width: 200px;
+    margin-top: 10px;
+    float:left;
+    border-radius: 60px;
+    background-color:#64b56a;
+    font-size: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: "monaco";
+}
+.button-aktif2:hover,
+.button-aktif2:active{
+    color: rgb(0, 0, 0);
+}
+.button-aktif3:hover,
+.button-aktif3:active{
+    color: rgb(0, 0, 0);
+}
+.bg-loader {
+    background-color: #eee;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bg-loader .loader {
+    width: 100px;
+    height: 100px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    border-top-color: rgb(255, 0, 0);
+    border-right-color: rgb(255, 0, 0) ;
+    border-bottom-color: rgb(255, 0, 0);
+    animation: puteran .8s linear infinite;
+}
+@keyframes puteran {
+   100% {
+       transform: rotate(360deg);
+
+    }
+}

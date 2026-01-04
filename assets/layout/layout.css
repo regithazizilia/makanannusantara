@@ -1,0 +1,57 @@
+.logo {}
+.navigasi {}
+.konten {}
+.sidebar {}
+.footer {}
+
+body {
+width: 960px; /*set lebar body website*/
+margin: 30px auto; /*set posisi body (auto; left; right; center)*/
+}
+main {
+display: flex;
+}
+.logo,
+.navigasi,
+.konten,
+.sidebar,
+.footer {
+margin-bottom: 5px;
+padding: 15px 0;
+}
+
+.logo {
+width: 85%;
+height: auto;
+background: #fff;
+text-align: center;
+}
+.navigasi {
+width: 85%;
+height: auto;
+background: #fff;
+text-align: center;
+}
+
+.column {
+	float: left;
+	padding: 10px;
+	height: 200px;
+}
+.column.konten {
+width: 32%;
+background: #fff;
+}
+.column.sidebar {
+width: 32%;
+background: #fff;
+}
+.column.sidebarbar {
+width: 32%;
+background: #fff;
+}
+.footer {
+width: 100%;
+background: #fff;
+text-align: center;
+}
